@@ -1,0 +1,47 @@
+:root {
+  /* Teal-Green & Warm Cookie Palette */
+  --kr-deep: #062B26;
+  --kr-teal: #0F4F47;
+  --kr-jade: #1F7F70;
+  --kr-mint: #8FE3C8;
+  --kr-mint-bright: #B5E0D2;
+  --kr-mist: #E7F3EE;
+  --kr-paper: #F7FCFA;
+  --kr-gold: #E9A94B;
+  --kr-gold-deep: #D28B2A;
+  --kr-cacao: #3B1E12;
+  --kr-sage: #43665E;
+  --kr-border: #C7DFD7;
+  --kr-sand-thumb: #D8EAE3;
+  --kr-muted-light: #B8D5CC;
+
+  /* Typography */
+  --font-display: 'Bowlby One', Impact, 'Arial Black', sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Motion Curves */
+  --out: cubic-bezier(0.23, 1, 0.32, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--kr-mist);
+  color: var(--kr-deep);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
